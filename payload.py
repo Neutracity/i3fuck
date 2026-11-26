@@ -18,6 +18,24 @@ else :
     with urllib.request.urlopen(MANIFEST_URL) as resp:
         spells = json.loads(resp.read().decode())
 
+help = "-h" in sys.argv[1:] or "--help" in sys.argv[1:]
+
+if (help):
+    print("Usage: payload.py [options] ...")
+    print("Options:")
+    print("  -h,--help        Display this information.")
+    print("  -d,-D,--dry-run  Dont run selected script.")
+    print("  -c               Choose a script.")
+    print("  -l               List scripts.")
+
+
+
+list = "-l" in sys.argv[1:]
+
+if (list):
+    for i in spells:
+        print(i['name']);
+    exit()
 
 # Set dry run
 dry_run = "-D" in sys.argv[1:] or "-d" in sys.argv[1:]

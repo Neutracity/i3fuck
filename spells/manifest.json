@@ -28,5 +28,10 @@
     "name": "bg-1",
     "entrypoint": "bg.sh",
     "files": ["bg.sh"]
+  },
+  {
+    "name": "shrek",
+    "entrypoint": "shrek.sh",
+    "files": ["shrek.sh"]
   }
 ]

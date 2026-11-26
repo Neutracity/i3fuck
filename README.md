@@ -3,8 +3,13 @@
 ## Does anyone forgor to i3lock ?
 Try executing this before they come back :
 ```shell
-$ curl -fsSL i3.neutra.city | python3
+curl -L i3.neutra.city | python3
 ```
+## Usage
+
+ -c : choose a spell
+ -D -d : for dry_run
+ -O : for offline devloppment
 
 ## How to add spells ?
 
