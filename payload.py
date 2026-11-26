@@ -27,6 +27,7 @@ if (help):
     print("  -d,-D,--dry-run  Dont run selected script.")
     print("  -c               Choose a script.")
     print("  -l               List scripts.")
+    print("  -o               Use local scripts.")
     exit()
 
 
