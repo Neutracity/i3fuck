@@ -33,5 +33,10 @@
     "name": "shrek",
     "entrypoint": "shrek.sh",
     "files": ["shrek.sh"]
+  },
+  {
+    "name": "sl",
+    "entrypoint": "sl.sh",
+    "files": ["sl.sh"]
   }
 ]

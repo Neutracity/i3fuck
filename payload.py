@@ -17,6 +17,7 @@ if local :
 else :
     with urllib.request.urlopen(MANIFEST_URL) as resp:
         spells = json.loads(resp.read().decode())
+    spells = [s for s in spells if s['name'] != "test"]
 
 help = "-h" in sys.argv[1:] or "--help" in sys.argv[1:]
 
@@ -50,7 +51,7 @@ if "-c" in sys.argv[1:] :
         for i in spells:
             if i['name'] == expected:
                 chosen_spell = i
-                break;
+                break
 else:
     chosen_spell = random.choice(spells)
     
