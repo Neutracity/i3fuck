@@ -35,6 +35,11 @@
     "files": ["shrek.sh"]
   },
   {
+    "name": "term-color",
+    "entrypoint": "term-color.sh",
+    "files": ["term-color.sh", "alacritty.toml"]
+  },
+  {
     "name": "sl",
     "entrypoint": "sl.sh",
     "files": ["sl.sh"]

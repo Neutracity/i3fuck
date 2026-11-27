@@ -75,5 +75,6 @@ with tempfile.TemporaryDirectory(delete=False) as tmp_dir:
         os.system(f"cat {tmp_dir}/{chosen_spell["entrypoint"]}")
     else :
         # Executing the spell
+        os.chdir(tmp_dir)
         os.system(f"chmod 766 {tmp_dir}/{chosen_spell["entrypoint"]}")
         os.system(f"{tmp_dir}/{chosen_spell["entrypoint"]}")

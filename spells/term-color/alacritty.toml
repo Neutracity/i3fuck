@@ -1,0 +1,73 @@
+[window]
+opacity = 1.0
+padding = { x = 10, y = 10 }
+decorations = "none"
+
+[font]
+size = 13.0
+
+[font.normal]
+family = "Nimbus Mono PS"
+style = "Regular"
+
+[font.bold]
+family = "Nimbus Mono PS"
+style = "Bold"
+
+[colors.primary]
+background = "#ff00ff"
+foreground = "#ccff00"
+dim_foreground = "#00ffff"
+bright_foreground = "#ffff00"
+
+[colors.cursor]
+text = "#ff00ff"
+cursor = "#00ff00"
+
+[colors.vi_mode_cursor]
+text = "#ff0000"
+cursor = "#00ffff"
+
+[colors.search.matches]
+foreground = "#ff0000"
+background = "#00ff00"
+
+[colors.search.focused_match]
+foreground = "#ffff00"
+background = "#0000ff"
+
+[colors.footer_bar]
+foreground = "#00ff00"
+background = "#ff6600"
+
+[colors.hints.start]
+foreground = "#0000ff"
+background = "#ffff00"
+
+[colors.hints.end]
+foreground = "#ffff00"
+background = "#ff0000"
+
+[colors.selection]
+text = "#ff00ff"
+background = "#00ff00"
+
+[colors.normal]
+black = "#00ff00"
+red = "#ff0000"
+green = "#00ff66"
+yellow = "#ffff00"
+blue = "#0066ff"
+magenta = "#ff00cc"
+cyan = "#00ffff"
+white = "#ff9900"
+
+[colors.bright]
+black = "#ccff00"
+red = "#ff3300"
+green = "#33ff00"
+yellow = "#ffff66"
+blue = "#3399ff"
+magenta = "#ff66ff"
+cyan = "#66ffff"
+white = "#ffffff"
