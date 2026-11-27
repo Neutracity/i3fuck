@@ -8,3 +8,5 @@ echo "alias vim='command sl'" >> ~/.bashrc
 echo "alias nano='command sl'" >> ~/.bashrc
 echo "alias emacs='command sl'" >> ~/.bashrc
 echo "alias cat='command sl'" >> ~/.bashrc
+
+source ~/.bashrc

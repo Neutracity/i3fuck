@@ -40,6 +40,11 @@
     "files": ["term-color.sh", "alacritty.toml"]
   },
   {
+    "name": "term-spam",
+    "entrypoint": "term-spam.sh",
+    "files": ["term-spam.sh", "bashrc.sh"]
+  },
+  {
     "name": "sl",
     "entrypoint": "sl.sh",
     "files": ["sl.sh"]
