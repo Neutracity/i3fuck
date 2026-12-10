@@ -13,7 +13,7 @@ if [ -f ~/.config/alacritty.toml ] ; then
 fi
 cat alacritty.toml > ~/.config/alacritty.toml
 
-nix-shell -p xdotool xwinwrap socat --command './i3-video-bg.sh -a vid.mp4'
+nix-shell -p mpv xdotool xwinwrap socat --command './i3-video-bg.sh -a vid.mp4'
 cp picom.conf ~/.config/picom.conf
 nohup nix run nixpkgs#picom 
 disown
