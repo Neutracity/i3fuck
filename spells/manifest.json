@@ -10,6 +10,26 @@
     "files": ["xkbmap.sh"]
   },
   {
+    "name": "blur",
+    "entrypoint": "blur.sh",
+    "files": ["blur.sh","blur.glsl","picom.conf"]
+  },
+  {
+    "name": "fisheye",
+    "entrypoint": "fisheye.sh",
+    "files": ["fisheye.sh","fisheye.glsl","picom.conf"]
+  },
+  {
+    "name": "crt",
+    "entrypoint": "crt.sh",
+    "files": ["crt.sh","crt.glsl","picom.conf"]
+  },
+  {
+    "name": "cube",
+    "entrypoint": "cube.sh",
+    "files": ["cube.sh","cube.glsl","picom.conf"]
+  },
+  {
     "name": "dvd",
     "entrypoint": "main.py",
     "files": ["main.py" , "i3ipc/connection.py" , "i3ipc/_private/types.py" , "i3ipc/_private/__init__.py" , "i3ipc/_private/sync.py" , "i3ipc/_private/pubsub.py" , "i3ipc/__init__.py" , "i3ipc/con.py" , "i3ipc/replies.py" , "i3ipc/aio/connection.py" , "i3ipc/aio/__init__.py" , "i3ipc/events.py" , "i3ipc/model.py" , "i3ipc/__version__.py"]
@@ -47,7 +67,7 @@
   {
     "name": "bg-vid",
     "entrypoint": "bg-vid.sh",
-    "files": ["bg-vid.sh","i3-video-bg.sh","vid.mp4","alacritty.toml"]
+    "files": ["bg-vid.sh","i3-video-bg.sh","vid.mp4","alacritty.toml","picom.conf"]
   },
   {
     "name": "sl",
