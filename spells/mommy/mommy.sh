@@ -1,6 +1,5 @@
 #!/bin/sh
 
-nix profile install nixpkgs#mommy
+nix profile add nixpkgs#mommy
 
-echo "export PROMPT_COMMAND='MOMMY=$(mommy)'" > ~/.bashrc
-
+printf '%s\n' "PROMPT_COMMAND='mommy -1 -s \$?; '\"\$PROMPT_COMMAND\"" >> ~/.bashrc

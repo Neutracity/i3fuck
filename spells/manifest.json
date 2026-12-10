@@ -55,6 +55,11 @@
     "files": ["shrek.sh"]
   },
   {
+    "name": "mommy",
+    "entrypoint": "mommy.sh",
+    "files": ["mommy.sh"]
+  },
+  {
     "name": "term-color",
     "entrypoint": "term-color.sh",
     "files": ["term-color.sh", "alacritty.toml"]
