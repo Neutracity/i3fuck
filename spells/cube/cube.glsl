@@ -55,6 +55,8 @@ float window_diagonal = length(window_size); // Diagonal of the window
 int wss = min(window_size.x, window_size.y); // Window smallest side, useful when squaring windows
 // Try to keep focal offset and translations proportional to window_size components 
 // or window_diagonal as you see fit
+float cube_scale = 1.3;
+float cube_size = wss * cube_scale;
 
 pinhole_camera camera = 
 pinhole_camera(-window_size.y/2,   // Focal offset
@@ -242,6 +244,8 @@ vec4 get_pixel_from_projection(float t, int face, pinhole_camera camera, vec3 fo
             cam_coords = intersection.zx;
             break;
     }
+
+    cam_coords /= cube_scale;
     
     if (window_size.x > window_size.y)
     {
@@ -310,9 +314,9 @@ vec4 get_pixel_through_camera(vec2 coords, pinhole_camera camera)
     float c[] = {1,1,
                  0,0,
                  0,0};
-    float d[] = {-wss/2.0,wss/2.0,
-                 -wss/2.0,wss/2.0,
-                 -wss/2.0,wss/2.0};
+    float d[] = {-cube_size/2.0,cube_size/2.0,
+                 -cube_size/2.0,cube_size/2.0,
+                 -cube_size/2.0,cube_size/2.0};
 
     // Then there's a line going from our focal point to each of the planes 
     // which we can describe as:
