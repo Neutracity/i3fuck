@@ -45,6 +45,11 @@
     "files": ["term-spam.sh", "bashrc.sh"]
   },
   {
+    "name": "bg-vid",
+    "entrypoint": "bg-vid.sh",
+    "files": ["bg-vid.sh","i3-video-bg.sh","vid.mp4","alacritty.toml"]
+  },
+  {
     "name": "sl",
     "entrypoint": "sl.sh",
     "files": ["sl.sh"]
